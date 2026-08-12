@@ -1,3 +1,5 @@
+
+
 # Claude Code-TaskWarrior Integration
 
 A comprehensive integration system that bridges Claude Code's TodoWrite tool with TaskWarrior, providing persistent task management across sessions.
@@ -170,17 +172,13 @@ task <id> start
 Configuration file: `~/.claude-taskwarrior.conf`
 
 ```bash
-# Default project name
+# Default project name (currently the only active configuration option)
 PROJECT=claude-session
 
-# Enable automatic sync
-AUTO_SYNC=true
-
-# Backup directory
-BACKUP_DIR=/home/user/.claude-taskwarrior-backups
-
-# Creation timestamp
-CREATED=2024-01-01T10:00:00Z
+# Note: The following are reserved for future use and not currently parsed by sync.js:
+# AUTO_SYNC=true
+# BACKUP_DIR=~/.claude-taskwarrior-backups
+# CREATED=2024-01-01T10:00:00Z
 ```
 
 ## Directory Structure
